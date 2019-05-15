@@ -9,21 +9,16 @@
 </p>
 <ul class=" list-paddingleft-2">
     <li>
-        <a href="#ssr-step1" rel="contents">1、购买Linux VPS</a>
- &nbsp; &nbsp;
+        1、购买Linux VPS
     </li>
     <li>
-        <a href="#ssr-step2" rel="contents">2、远程连接Linux VPS 搭建SSR</a>
-
- &nbsp; &nbsp;
+        2、远程连接Linux VPS 搭建SSR
     </li>
     <li>
-        <a href="#ssr-step3" rel="contents">3、下载SSR的对应的客户端，配置SSR</a>
- &nbsp; &nbsp;
+        3、下载SSR的对应的客户端，配置SSR
     </li>
     <li>
-        <a href="#ssr-step4" rel="contents">4、搭建BBR加速，使网络更快</a>
- &nbsp; &nbsp;
+       4、搭建BBR加速，使网络更快
     </li>
 </ul>
 <p>
