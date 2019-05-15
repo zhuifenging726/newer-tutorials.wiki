@@ -18,16 +18,13 @@
 </p>
 <ul class=" list-paddingleft-2">
     <li>
-        <a href="#ssr-vps-recommend-step1">Hostwinds 数据中心节点选择</a>
-        &nbsp; &nbsp;
+       Hostwinds 数据中心节点选择
     </li>
     <li>
-        <a href="#ssr-vps-recommend-step2">Hostwinds 怎么样？实际效果图告诉你一切</a>
-        &nbsp; &nbsp;
+Hostwinds 怎么样？实际效果图告诉你一切
     </li>
     <li>
-        <a href="#ssr-vps-recommend-step3">Hostwinds 新手购买教程</a>
-        &nbsp; &nbsp;
+Hostwinds 新手购买教程
     </li>
 </ul>
 <p></p>
