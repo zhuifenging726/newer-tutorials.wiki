@@ -1,0 +1,156 @@
+<p>
+    搭建SSR小飞机我们肯定会使用国外飞机场VPS，如果不会选择飞机场VPS那么很有可能没有什么用，这里就推荐一款国外飞机场VPS,搭建SSR看4K视频也是无压力的。
+</p>
+<p>
+    <a href="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2019-01-25/2ca4c4e4-41d1-4387-876f-c0c0d6bd3f8a.jpg" title="搭建SSR飞机场VPS推荐-看外网4K视频无压力">
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;<img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2019-01-25/2ca4c4e4-41d1-4387-876f-c0c0d6bd3f8a.jpg" alt="搭建SSR飞机场VPS推荐-看外网4K视频无压力" title="搭建SSR飞机场VPS推荐-看外网4K视频无压力" />
+        &nbsp; &nbsp;
+    </a>
+</p>
+<p>
+    这款VPS就是<a href="https://www.hostwinds.com/3704.html" target="_blank" rel="nofollow">Hostwinds</a>，这是一家美国VPS主机商，从事VPS托管多年，稳定速度快。
+</p>
+<p>
+    <a href="https://www.hostwinds.com/3704.html" target="_blank" rel="nofollow">Hostwinds</a> Linux VPS 最低价格是<span class="red-text">3.59美元/月</span>，合人民币也就25元，拥有1000M带宽口，每月1000G的流量，几乎是完全满足所有用户的需求的，并且还支持<span class="blue-text">支付宝</span>付款，大陆用户购买是非常方便的。
+</p>
+<p>
+    我们将从下面几个方便来介绍Hostwinds。
+</p>
+<ul class=" list-paddingleft-2">
+    <li>
+        <a href="#ssr-vps-recommend-step1">Hostwinds 数据中心节点选择</a>
+        &nbsp; &nbsp;
+    </li>
+    <li>
+        <a href="#ssr-vps-recommend-step2">Hostwinds 怎么样？实际效果图告诉你一切</a>
+        &nbsp; &nbsp;
+    </li>
+    <li>
+        <a href="#ssr-vps-recommend-step3">Hostwinds 新手购买教程</a>
+        &nbsp; &nbsp;
+    </li>
+</ul>
+<p></p>
+<div>
+    <h2>
+        Hostwinds 数据中心节点选择
+    </h2>
+    <p>
+        Hostwinds 有西雅图和达拉斯两个数据中心，这两个数据中心各有特点。
+    </p>
+    <p>
+        达拉斯(Dallas)数据中心访问速度比西雅图稍慢，分配的IP都没有被大陆屏蔽，如果是浏览网页，不需要看4k的高质量视频建议选择达拉斯数据中心，不会有任何的屏蔽问题。
+    </p>
+    <p>
+        西雅图(Seattle)数据中心访问比达拉斯要快，看4k视频也是没有压力的，但是西雅图数据中心的部分ip是被大陆屏蔽了，如果不幸中招就要根据<a href="/hostwinds-ssh-connect-error/" target="_blank">Hostwinds IP被屏蔽的解决方法</a>去解决，会稍微麻烦一点，为了速度麻烦一点也是值得的，小编自己使用的就是西雅图数据中心的。
+    </p>
+    <p>
+        购买的时候默认是选中的西雅图数据中心的，注意选择。
+    </p>
+</div>
+<div>
+    <h2>
+        Hostwinds 怎么样？实际效果图告诉你一切
+    </h2>
+    <p>
+        下面是西雅图数据中心访问油管的效果图片：
+    </p><a href="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-08-23/hostwinds-review-visit-foreign-test.jpg" target="_blank" rel="nofollow">
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;<img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-08-23/hostwinds-review-visit-foreign-test.jpg" title="Hostwinds 西雅图数据中心访问外网图" alt="美国VPS Hostwinds 测评：Hostwinds 西雅图数据中心访问外网图" />
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+    </a>
+
+    &nbsp; &nbsp;&nbsp; &nbsp;
+    <p>
+        通过效果可以看到，连接下载速度达到了34195 Kbps，有了这个速度干什么都行了。
+    </p>
+    <p>
+        更详细的测评可以参考:<a href="https://www.vps234.com/usa-vps-hostwinds-review/" target="_blank">https://www.vps234.com/usa-vps-hostwinds-review/</a>。
+    </p>
+</div>
+<div>
+    <h2>
+        Hostwinds 新手购买教程
+    </h2>
+    <p>
+        下面我们根据图文教程来一步步说明Hostwinds的新手购买步骤。
+    </p>
+    <p>
+        1、通过<a href="https://www.hostwinds.com/3704.html" rel="nofollow" target="_blank">Hostwinds 优惠链接进入</a>Hostwinds 首页，选择“VPS”下的&quot;Unmanaged VPS&quot;，这里是最便宜的。关于Unmanaged VPS和Managed VPS可以参考<a href="https://www.vps234.com/unmanaged-semi-managed-vps/" target="_blank">Unmanaged VPS、Semi-Managed VPS和Managed VPS分别是什么</a>
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Home-Page.jpg" alt="Hostwinds 首页" />
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+    </p>
+    <p>
+        2、进入VPS选择页面后，选择第一个按钮“ORDER PACKAGE”按钮进入信息填写页面，如下所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Plan-Select.jpg" alt="Hostwinds 套餐选择" />
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+    </p>
+    <p>
+        3、进入信息填写页面后首先填写账号信息，如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Account-Information.jpg" alt="Hostwinds 账号信息" />
+        &nbsp; &nbsp;
+    </p>
+    <p>
+        4、然后向下滚动填写用户信息，如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Client-Information.jpg" alt="Hostwinds 用户信息" />
+        &nbsp; &nbsp;
+    </p>
+    <p>
+        5、然后选择购买时间、数据中心、操作系统，红色部分需要自己选择，绿色一般我们默认，<span class="red-text">可以按月购买，但是建议第一次购买时间选择长一点，这样优惠要大很多，不然后面续费优惠力度就没有这么大了。</span> 如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Package-Information-new.jpg" alt="Hostwinds 套餐附加信息选择" />
+        &nbsp; &nbsp;
+    </p>
+    <p>
+        6、默认是自动云备份的，这里不需要，去掉勾选， 如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Services-Select.jpg" alt="Hostwinds 自动备份选择" />
+        &nbsp; &nbsp;
+    </p>
+    <p>
+        7、然后选择付款方式，一般我们选择支付宝进行付款（注意不要使用代理，只有国内IP的时候才有支付宝付款方式），如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Account-Payment-Information.jpg" alt="Hostwinds 付款方式" />
+        &nbsp; &nbsp;
+    </p>
+    <p>
+        8、最后确认订单，勾选同意协议，然后点击“Complete Order”按钮进行下单， 如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Order-Confirm-new.jpg" alt="Hostwinds下单" />
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+    </p>
+    <p>
+        9、下单完成后订单结果如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/2018-07-25/Hostwinds-Order-Result.png" alt="Hostwinds下单" />
+        &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+    </p>
+    <p>
+        完成后就会在邮箱收到相关的VPS登录信息，收到信息要稍等VPS服务器启动，等到可以ping通了就表示启动了，可以进行SSH连接了。
+    </p>
+    <p>
+        以上就是Hostwinds的新手购买教程，按照步骤一步步来是非常方便简单的。
+    </p>
+</div>
+<p>
+    关于怎样使用Linux VPS搭建小飞机 SSR 可以参考 <a href="http://t.cn/EKCVZpK" target="_blank">http://t.cn/EKCVZpK</a>。
+</p>
+<p>
+    购买后遇到无法登录上的问题参考：<a href="https://www.vps234.com/usa-vps-hostwinds-ssh-connect-error/" target="_blank">https://www.vps234.com/usa-vps-hostwinds-ssh-connect-error/</a>。
+</p>
+<p>
+    以上就是VPS推荐的飞机场VPS<a href="https://www.hostwinds.com/3704.html" target="_blank" rel="nofollow">Hostwinds</a>，几乎是搭建SSR的最佳选择，比起Linode、Vultr、搬瓦工这些比起来真的是好太多了，速度快还便宜，希望可以帮助到需要飞机场VPS的朋友。
+</p>
