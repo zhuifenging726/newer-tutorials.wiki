@@ -103,7 +103,7 @@
         </table>
     </div>
     <p>
-        Hostwinds的详细购买教程可以参考：<a href="/hostwinds-purchase-tutorial/" target="_blank">https://www.vps234.com/hostwinds-purchase-tutorial/</a>
+        Hostwinds的详细购买教程可以参考：<a href="https://www.vps234.com/hostwinds-purchase-tutorial/" target="_blank">https://www.vps234.com/hostwinds-purchase-tutorial/</a>
  &nbsp; &nbsp;
     </p>
     <p>
@@ -137,7 +137,7 @@
         连接Linux VPS需要使用<span class="red-text">SSH工具</span>，这里推荐使用<span class="red-text">Xshell</span>可以复制粘贴命令，Xshell本身是需要付款的，作为中国人当然是使用破解版了，这里提供下载包：<a href="https://vps234.oss-cn-shanghai.aliyuncs.com/download/Xshell-6.0.0086p.zip" target="_blank" rel="nofollow">https://vps234.oss-cn-shanghai.aliyuncs.com/download/Xshell-6.0.0086p.zip</a>。
     </p>
     <p>
-        SSH连接Linux VPS方法参考教程<a href="/xshell-connect-linux-vps-guide/" target="_blank">https://www.vps234.com/xshell-connect-linux-vps-guide/</a>。
+        SSH连接Linux VPS方法参考教程<a href="https://www.vps234.com/xshell-connect-linux-vps-guide/" target="_blank">https://www.vps234.com/xshell-connect-linux-vps-guide/</a>。
     </p>
     <p>
         通过上面的教程连接到Linux VPS后，我们需要通过命令开始进行SSR的搭建，连接成功的界面如下所示：
@@ -147,7 +147,7 @@
  &nbsp; &nbsp;
     </p>
     <p>
-        <b>注意：</b>如果出现Hostwinds无法登录的情况，请参考解决办法：<a href="/usa-vps-hostwinds-ssh-connect-error/" target="_blank">https://www.vps234.com/usa-vps-hostwinds-ssh-connect-error/</a>。
+        <b>注意：</b>如果出现Hostwinds无法登录的情况，请参考解决办法：<a href="https://www.vps234.com/usa-vps-hostwinds-ssh-connect-error/" target="_blank">https://www.vps234.com/usa-vps-hostwinds-ssh-connect-error/</a>。
     </p>
     <p>
         在上图的待输入内容处，粘贴下面的命令（复制下面的命令，然后在Xshell待输入内容处“鼠标右键”/“粘贴”即可）：
