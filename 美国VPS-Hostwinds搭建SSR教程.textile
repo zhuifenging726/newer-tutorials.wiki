@@ -176,7 +176,7 @@
     Hostwinds搭建SSR总结
 </h2>
 <p>
-    怎样使用SSR各种平台客户端这里就不详细介绍了，不明白的可以参考<a href="https://www.vps234.com/linux-vps-ssr-by-hostwinds-tutorials/#ssr-step3" target="_blank">SSR的对应的SSR客户端</a>。
+    怎样使用SSR各种平台客户端这里就不详细介绍了，不明白的可以参考<a href="https://github.com/zhuifenging726/newer-tutorials/wiki/%E4%BD%BF%E7%94%A8Linux-VPS%E6%90%AD%E5%BB%BASSR%E7%A4%BA%E4%BE%8B%E6%95%99%E7%A8%8B" target="_blank">SSR的对应的SSR客户端</a>。
 </p>
 <p>
     以上就是美国VPS Hostwinds搭建SSR的教程，通过教可以轻松实现Hostwinds搭建SSR，希望可以帮助需要使用Hostwinds搭建SSR的朋友。
