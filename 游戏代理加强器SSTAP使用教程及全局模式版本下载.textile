@@ -89,7 +89,7 @@
     SSTAP使用教程总结
 </h2>
 <p>
-    SSTAP 最合适的是游戏代理及加速，如果仅仅是上网还是选择ssr方式最方便，ssr方式可以参考：<a href="https://www.vps234.com/linux-vps-ssr-by-hostwinds-tutorials/" target="_blank">https://www.vps234.com/linux-vps-ssr-by-hostwinds-tutorials/</a>
+    SSTAP 最合适的是游戏代理及加速，如果仅仅是上网还是选择ssr方式最方便，ssr方式可以参考：<a href="http://t.cn/EKCVZpK" target="_blank">http://t.cn/EKCVZpK</a>
 </p>
 <p>
     如果连接不上请关闭：360杀毒软件、360安全卫士、qq电脑管家之类的杀毒软件。
