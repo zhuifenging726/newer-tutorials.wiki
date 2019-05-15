@@ -1,0 +1,46 @@
+<p>
+    今天(2019年3月1日)很多朋友跟我反映Hostwinds SSR不能访问了，但是VPS可以登录，是不是被封了，确实是被封了，但是至少封了端口，因为之前我写了篇<a href="http://t.cn/EKCVZpK" target="_blank">使用Linux VPS搭建SSR示例教程，提供SSR客户端下载</a>的SSR搭建教程，文中介绍使用8090端口，然后今天正是8090端口被封了，所以SSR就就不能访问了，解决的方法其实很简单，就是修改SSR的端口就可以了。
+</p>
+<p>
+    Hostwinds 修改SSR端口的方法
+</p>
+<p>
+    之前使用的是下面的命令搭建SSR：
+</p>
+<p style="background:#000;color:green;padding: 10px;font-size: 14px;">
+    yum -y install wget<br/>
+ &nbsp; &nbsp;wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssr.sh &amp;&amp; chmod +x ssr.sh &amp;&amp; bash ssr.sh
+</p>
+<p>
+    要想修改SSR端口非常简单，Linux SSH登录后，输入如下命令：
+</p>
+<p style="background:#000;color:green;padding: 10px;font-size: 14px;">
+    bash ssr.sh
+</p>
+<p>
+    然后如下图所示，输入数字 <span class="red-text">7</span>，如下图所示：
+</p>
+<p>
+    <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-3-1/bash-ssr-command.jpg" alt="修改SSR端口，输入命令" title="修改SSR端口，输入命令"/>
+</p>
+<p>
+    然后修改什么用户配置，这里是修改SSR端口，所以选择 <span class="red-text">1</span>，如下图所示：
+</p>
+<p>
+    <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-3-1/bash-ssr-command-change-port.jpg" alt="选择1修改SSR端口" title="选择1修改SSR端口"/>
+</p>
+<p>
+    然后输入一个端口，尽量大一点，不要与教程一样了，不然多了一样会被封，如下图输入端口：
+</p>
+<p>
+    <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-3-1/bash-ssr-command-input-port.jpg" alt="修改SSR端口输入端口" title="修改SSR端口输入端口"/>
+</p>
+<p>
+    最后点击回车，修改成功，如下图所示：
+</p>
+<p>
+    <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-3-1/bash-ssr-command-change-port-success.jpg" alt="修改SSR端口输入端口" title="修改SSR端口输入端口"/>
+</p>
+<p>
+    以上就是Hostwinds SSR突然不能访问了的具体解决办法，只要修改下SSR端口就可以了，不要着急，Hostwinds一般是不会封IP，下次同样的情况按照此方法即可。
+</p>
