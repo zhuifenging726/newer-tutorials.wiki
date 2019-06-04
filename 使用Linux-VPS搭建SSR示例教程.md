@@ -264,14 +264,83 @@
 </div>
 
 <h2>
-注意要装加速才能最快！！！
+**注意要装加速才能最快！！！**
 </h2>
 <h2>
-注意要装加速才能最快！！！
+**注意要装加速才能最快！！！**
 </h2>
 <h2>
-注意要装加速才能最快！！！
+**注意要装加速才能最快！！！**
 </h2>
+
+<div>
+    <h2>
+        SSR基础上搭建BBR加速
+    </h2>
+    <p>
+        BBR是Google的一款SSR加速产品，使用下面的命令就可以实现BBR加速，只有Hostwinds等少数KVM VPS才支持BBR加速，这也是我们推荐选择Hostwinds的原因。
+    </p>
+    <p>
+        在xShell连接端输入，如下命令，然后回车：
+    </p>
+    <p style="background:#000;color:green;padding: 10px;font-size: 14px;">
+yum -y install wget
+
+wget --no-check-certificate https://github.com/teddysun/across/raw/master/bbr.sh
+
+chmod +x bbr.sh
+
+./bbr.sh
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute.jpg" title="SRR 搭建并使用BBR加速 - 命令输入" alt="SRR 搭建并使用BBR加速 - 命令输入"/>
+ &nbsp; &nbsp;
+    </p>
+    <p>
+        然后按任意键进行部署
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute-confirm.jpg" title="SRR 搭建并使用BBR加速 - 命令输入确认" alt="SRR 搭建并使用BBR加速 - 命令输入确认"/>
+ &nbsp; &nbsp;
+    </p>
+    <p>
+        然后需要等待命令执行，大约5分钟，如下图所示：
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute-confirmed.jpg" title="SRR 搭建并使用BBR加速 - 命令输入确认执行中" alt="SRR 搭建并使用BBR加速 - 命令输入确认执行中"/>
+ &nbsp; &nbsp;
+    </p>
+    <p>
+        会在下面的图片过程中等待一会儿
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute-confirmed1.jpg" title="SRR 搭建并使用BBR加速 - 命令输入确认执行中等待图" alt="SRR 搭建并使用BBR加速 - 命令输入确认执行中等待图"/>
+ &nbsp; &nbsp;
+    </p>
+    <p>
+        最后完成后需要重启，根据提示输入：y，重启服务器即可生效
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-reboot.jpg" title="SRR 搭建并使用BBR加速 - 重启生效" alt="SRR 搭建并使用BBR加速 - 重启生效"/>
+ &nbsp; &nbsp;
+    </p>
+    <p>
+        如果错过了重启步骤，直接输入重启命令命令：
+    </p>
+    <p style="background:#000;color:green;padding: 10px;font-size: 14px;">
+        reboot
+    </p>
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-reboot-manual.jpg" title="SRR 搭建并使用BBR加速 - 重启生效" alt="SRR 搭建并使用BBR加速 - 重启生效"/>
+ &nbsp; &nbsp;
+    </p>
+    <p>
+        然后耐心等待，待服务器重启后即可自动开启SSR加速。(这里注意如果是centos 7系统重启后可能防火墙阻止了SSR，需要关闭防火墙，如果是centos 6就不会有这个问题，所以我们建议使用的是Hostwinds的centos 6操作系统。)
+    </p>
+    <p>
+        重新打开YouTube(油管)或者Google其他网站试一下，速度会快很多。
+    </p>
+</div>
 
 <div>
     <h2>
@@ -529,74 +598,7 @@
         以上就是Mac配置SSR客户端的示例教程。
     </p>
 </div>
-<div>
-    <h2>
-        SSR基础上搭建BBR加速
-    </h2>
-    <p>
-        BBR是Google的一款SSR加速产品，使用下面的命令就可以实现BBR加速，只有Hostwinds等少数KVM VPS才支持BBR加速，这也是我们推荐选择Hostwinds的原因。
-    </p>
-    <p>
-        在xShell连接端输入，如下命令，然后回车：
-    </p>
-    <p style="background:#000;color:green;padding: 10px;font-size: 14px;">
-yum -y install wget
 
-wget --no-check-certificate https://github.com/teddysun/across/raw/master/bbr.sh
-
-chmod +x bbr.sh
-
-./bbr.sh
-    </p>
-    <p>
-        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute.jpg" title="SRR 搭建并使用BBR加速 - 命令输入" alt="SRR 搭建并使用BBR加速 - 命令输入"/>
- &nbsp; &nbsp;
-    </p>
-    <p>
-        然后按任意键进行部署
-    </p>
-    <p>
-        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute-confirm.jpg" title="SRR 搭建并使用BBR加速 - 命令输入确认" alt="SRR 搭建并使用BBR加速 - 命令输入确认"/>
- &nbsp; &nbsp;
-    </p>
-    <p>
-        然后需要等待命令执行，大约5分钟，如下图所示：
-    </p>
-    <p>
-        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute-confirmed.jpg" title="SRR 搭建并使用BBR加速 - 命令输入确认执行中" alt="SRR 搭建并使用BBR加速 - 命令输入确认执行中"/>
- &nbsp; &nbsp;
-    </p>
-    <p>
-        会在下面的图片过程中等待一会儿
-    </p>
-    <p>
-        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-excute-confirmed1.jpg" title="SRR 搭建并使用BBR加速 - 命令输入确认执行中等待图" alt="SRR 搭建并使用BBR加速 - 命令输入确认执行中等待图"/>
- &nbsp; &nbsp;
-    </p>
-    <p>
-        最后完成后需要重启，根据提示输入：y，重启服务器即可生效
-    </p>
-    <p>
-        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-reboot.jpg" title="SRR 搭建并使用BBR加速 - 重启生效" alt="SRR 搭建并使用BBR加速 - 重启生效"/>
- &nbsp; &nbsp;
-    </p>
-    <p>
-        如果错过了重启步骤，直接输入重启命令命令：
-    </p>
-    <p style="background:#000;color:green;padding: 10px;font-size: 14px;">
-        reboot
-    </p>
-    <p>
-        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssr-bbr-setup-reboot-manual.jpg" title="SRR 搭建并使用BBR加速 - 重启生效" alt="SRR 搭建并使用BBR加速 - 重启生效"/>
- &nbsp; &nbsp;
-    </p>
-    <p>
-        然后耐心等待，待服务器重启后即可自动开启SSR加速。(这里注意如果是centos 7系统重启后可能防火墙阻止了SSR，需要关闭防火墙，如果是centos 6就不会有这个问题，所以我们建议使用的是Hostwinds的centos 6操作系统。)
-    </p>
-    <p>
-        重新打开YouTube(油管)或者Google其他网站试一下，速度会快很多。
-    </p>
-</div>
 <h2>
     总结Hostwinds Linux VPS搭建SSR
 </h2>
