@@ -354,16 +354,16 @@ chmod +x bbr.sh
     </p>
     <ul class=" list-paddingleft-2">
         <li>
-            <a href="#ssr-step3-1" rel="contents">Windows系统SSR客户端连接</a> 
+            Windows系统SSR客户端连接
         </li>
         <li>
-            <a href="#ssr-step3-2" rel="contents">Android系统SSR客户端连接</a> 
+           Android系统SSR客户端连接
         </li>
         <li>
-            <a href="#ssr-step3-3" rel="contents">IOS系统IPhone苹果手机SSR客户端连接</a> 
+           IOS系统IPhone苹果手机SSR客户端连接
         </li>
         <li>
-            <a href="#ssr-step3-4" rel="contents">Mac SSR客户端连接</a> 
+            Mac SSR客户端连接
         </li>
     </ul>
     <div>
