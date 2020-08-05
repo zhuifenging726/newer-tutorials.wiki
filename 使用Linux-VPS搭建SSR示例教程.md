@@ -146,6 +146,16 @@
         <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/linux-vps-ssr-ssh-connect.jpg" alt="通过Xshell进行Linux SSH连接成功的示例图" title="图片所示为使用SSH方式连接Linux VPS成功的成功示意图"/>
  &nbsp; &nbsp;
     </p>
+
+   <p>
+      或者像下面这样也是登录成功的：
+   </p>
+
+    <p>
+        <img src="https://vps234.oss-cn-shanghai.aliyuncs.com/Content/1-2019/2019-1-6/ssh-connect-success-v2.png" alt="通过Xshell进行Linux SSH连接成功的示例图" title="图片所示为使用SSH方式连接Linux VPS成功的成功示意图2"/>
+ &nbsp; &nbsp;
+    </p>
+
     <p>
         <b>注意：</b>如果出现Hostwinds无法登录的情况，请参考解决办法：<a href="https://www.vps234.com/usa-vps-hostwinds-ssh-connect-error/" target="_blank">https://www.vps234.com/usa-vps-hostwinds-ssh-connect-error/</a>。
     </p>
