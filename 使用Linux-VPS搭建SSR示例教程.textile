@@ -295,11 +295,8 @@
     </p>
     <p style="background:#000;color:green;padding: 10px;font-size: 14px;">
 yum -y install wget
-
-wget --no-check-certificate https://github.com/teddysun/across/raw/master/bbr.sh
-
+wget –no-check-certificate https://github.com/teddysun/across/raw/master/bbr.sh
 chmod +x bbr.sh
-
 ./bbr.sh
     </p>
     <p>
